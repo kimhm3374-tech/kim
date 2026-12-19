@@ -1,0 +1,15 @@
+{
+  "강의 분야": [
+    {"name": "생성형 AI 업무 활용", "level": 5}, {"name": "프롬프트 설계", "level": 5},
+    {"name": "업무 자동화(노코드)", "level": 4}, {"name": "AI 윤리·보안 교육", "level": 4},
+    {"name": "교사 연수", "level": 4}, {"name": "청소년 코딩·AI", "level": 4}
+  ],
+  "교육 설계": [
+    {"name": "커리큘럼 설계", "level": 5}, {"name": "실습 자료 제작", "level": 5},
+    {"name": "교육 성과 측정", "level": 4}, {"name": "온라인 강의 제작", "level": 4}
+  ],
+  "도구": [
+    {"name": "ChatGPT / Claude / Gemini", "level": 5}, {"name": "Notion", "level": 5},
+    {"name": "Zapier / Make", "level": 4}, {"name": "Canva", "level": 4}, {"name": "Mentimeter", "level": 4}
+  ]
+}

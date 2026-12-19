@@ -1,0 +1,5 @@
+[
+  {"quote": "어렵게만 느껴졌던 AI를 바로 업무에 써볼 수 있어서 좋았습니다. 실습이 정말 알찼어요.", "name": "김○○", "affiliation": "가상 공공기관 주무관", "course": "public-genai"},
+  {"quote": "한 달 걸리던 월간 보고서 초안이 하루 만에 나옵니다. 팀 전체가 같이 들었으면 좋겠어요.", "name": "이○○", "affiliation": "가상 제조업체 팀장", "course": "automation-workshop"},
+  {"quote": "교과 수업에 바로 적용할 수 있는 예시가 많아서 학교에서 큰 도움이 됐습니다.", "name": "박○○", "affiliation": "가상 중학교 교사", "course": "teacher-ai"}
+]

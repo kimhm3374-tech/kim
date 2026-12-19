@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != '/' %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description }}">
+<link rel="icon" href="{{ '/assets/img/logo.jpg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+{% assign home = '/' | relative_url %}
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="{{ home }}"><img src="{{ '/assets/img/logo.jpg' | relative_url }}" alt="">{{ site.data.profile.name }}</a>
+    <nav aria-label="주 메뉴">
+      <ul>
+        <li><a href="{{ home }}#about">소개</a></li>
+        <li><a href="{{ home }}#courses">강의</a></li>
+        <li><a href="{{ home }}#career">경력</a></li>
+        <li><a href="{{ home }}#reviews">후기</a></li>
+        <li><a href="{{ home }}#schedule">일정</a></li>
+        <li><a href="{{ home }}#calendar">캘린더</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}">블로그</a></li>
+        <li><a class="btn" href="{{ home }}#contact">강의 문의</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="top">
+{{ content }}
+</main>
+<footer class="site">
+  <div class="wrap"><span>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }} ({{ site.data.profile.nameEn }})</span><span>{{ site.data.profile.location }}</span></div>
+</footer>
+<button class="totop" id="totop" type="button" aria-label="맨 위로 올라가기">↑</button>
+<script>
+(function(){
+  var b=document.getElementById('totop');
+  function t(){b.classList.toggle('show',window.scrollY>400)}
+  window.addEventListener('scroll',t,{passive:true});t();
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>

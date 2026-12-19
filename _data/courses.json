@@ -1,0 +1,80 @@
+[
+  {
+    "id": "public-genai",
+    "title": "공공기관 생성형 AI 업무활용",
+    "category": "기업·기관 교육",
+    "period": "2024.03 ~ 2025.11",
+    "audience": "공공기관 직원",
+    "format": "오프라인 / 4시간 / 30~40명",
+    "summary": "공문·보고서·회의록 작성에 생성형 AI를 안전하게 쓰는 방법을 실습으로 익히는 과정.",
+    "outcomes": ["누적 1,800명 수료", "만족도 4.8 / 5.0", "보안 가이드라인 포함 커리큘럼"],
+    "tools": ["ChatGPT", "Claude", "Notion"],
+    "thumbnail": "assets/images/course-public.svg",
+    "featured": true
+  },
+  {
+    "id": "automation-workshop",
+    "title": "보고서 3시간→30분 업무자동화 워크숍",
+    "category": "기업·기관 교육",
+    "period": "2024.05 ~ 현재",
+    "audience": "중소기업 실무자",
+    "format": "오프라인·온라인 / 3시간 / 20명",
+    "summary": "반복 업무를 AI와 노코드 도구로 자동화해 보는 실습형 워크숍.",
+    "outcomes": ["420명 수료", "만족도 4.9 / 5.0", "참가자 1인당 자동화 1건 완성"],
+    "tools": ["ChatGPT", "Zapier", "Make", "Google Sheets"],
+    "thumbnail": "assets/images/course-automation.svg",
+    "featured": true
+  },
+  {
+    "id": "teen-maker",
+    "title": "청소년 AI 메이커 캠프",
+    "category": "청소년 교육",
+    "period": "2024.07 ~ 2024.08",
+    "audience": "중·고등학생",
+    "format": "방학 캠프 / 3일 / 25명",
+    "summary": "이미지 분류 모델을 직접 만들고 AI 윤리 토론까지 해 보는 체험형 캠프.",
+    "outcomes": ["260명 참여", "만족도 4.7 / 5.0", "팀별 미니 프로젝트 발표"],
+    "tools": ["Teachable Machine", "Scratch", "Canva"],
+    "thumbnail": "assets/images/course-teen.svg",
+    "featured": false
+  },
+  {
+    "id": "teacher-ai",
+    "title": "교사를 위한 AI 수업 설계 연수",
+    "category": "교원 연수",
+    "period": "2025.01 ~ 2025.12",
+    "audience": "초·중등 교사",
+    "format": "직무연수 / 15시간",
+    "summary": "AI를 활용한 수업안 설계와 평가, 학생 AI 활용 지도 방법을 다루는 연수.",
+    "outcomes": ["380명 수료", "만족도 4.8 / 5.0", "교과별 수업안 샘플 제공"],
+    "tools": ["ChatGPT", "Canva", "Google Classroom"],
+    "thumbnail": "assets/images/course-teacher.svg",
+    "featured": true
+  },
+  {
+    "id": "online-intro",
+    "title": "비전공자를 위한 AI 입문 (온라인)",
+    "category": "온라인 강의",
+    "period": "2023.09 ~ 현재",
+    "audience": "일반 직장인·학생",
+    "format": "VOD / 총 6시간 40분",
+    "summary": "AI의 원리부터 프롬프트 작성, 일상·업무 활용까지 다루는 입문 강의.",
+    "outcomes": ["수강생 4,200명", "만족도 4.7 / 5.0"],
+    "tools": ["ChatGPT", "Claude", "Gemini"],
+    "thumbnail": "assets/images/course-online.svg",
+    "featured": false
+  },
+  {
+    "id": "book-prompt",
+    "title": "『프롬프트 첫걸음』 공동 집필",
+    "category": "집필",
+    "period": "2024.09 ~ 2025.04",
+    "audience": "AI 입문자",
+    "format": "단행본 / 공저 2인",
+    "summary": "실습 예제 중심으로 구성한 프롬프트 입문서.",
+    "outcomes": ["초판 3,000부", "교육 현장 교재로 채택"],
+    "tools": ["Notion", "Claude"],
+    "thumbnail": "assets/images/course-book.svg",
+    "featured": false
+  }
+]
